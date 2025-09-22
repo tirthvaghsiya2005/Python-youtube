@@ -1,0 +1,18 @@
+age = int(input("Enter your age: "))
+
+#if statement no 1
+if(age%2 == 0):
+    print("The number is even.")
+
+#if statement no 2
+if (age >= 18):
+    print("You are an adult.")
+    print("You can vote.")
+
+elif (age < 0):
+    print("Invalid age entered.")
+    print("Age cannot be negative.")  
+    
+else:
+    print("You are a minor.")
+    print("You cannot vote.")

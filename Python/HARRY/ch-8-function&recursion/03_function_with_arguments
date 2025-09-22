@@ -1,0 +1,8 @@
+def goodDay(name,engineer):
+    print("Good day " + name)
+    print("  the " + engineer + " engineer")
+    print("  How are you doing today?") 
+
+goodDay("John", "software")
+goodDay("Jane", "mechanical")
+goodDay("Jack", "civil")    
